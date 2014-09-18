@@ -20,7 +20,7 @@ foreach (BlinkstickHid device in BlinkstickHid.AllDevices())
     if (device.OpenDevice ()) 
     {
         ///Set color to white
-        device.set_color(255, 255, 255);
+        device.SetLedColor(255, 255, 255);
     }
 }
 
