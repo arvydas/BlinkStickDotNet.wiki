@@ -6,7 +6,7 @@ Here is the quick and easy way to get you started using BlinkStickDotNet.
 
 First include BlinkStick.Hid and additional libraries to your project. Add reference to BlinkStick.Hid.
 
-```c
+```c#
 using BlinkStick.Hid;
 
 
