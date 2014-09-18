@@ -8,6 +8,7 @@ First include BlinkStick.Hid and additional libraries to your project. Add refer
 
 ```c#
 using BlinkStick.Hid;
+using System.Collections.Generic;
 
 
 //find devices
