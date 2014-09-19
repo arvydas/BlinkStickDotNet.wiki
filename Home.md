@@ -2,14 +2,14 @@ Welcome to the BlinkStickDotNet wiki!
 
 This is officially supported BlinkStick API implementation for Microsoft.NET/Mono frameworks.
 
-# BlinkStick and BlinkStick Pro
+### BlinkStick and BlinkStick Pro
 
 * [[Get Information About BlinkStick]]
 * [[Find By Serial Number]]
 * [[Set Random Color]]
 * [[Turn BlinkStick Off]]
 
-# BlinkStick Pro
+### BlinkStick Pro
 
 * [[Set Indexed Colors]]
 * [[Send Color Frame]]
