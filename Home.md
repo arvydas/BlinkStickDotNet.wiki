@@ -9,6 +9,8 @@ This is officially supported BlinkStick API implementation for Microsoft.NET/Mon
 * [[Set Random Color]]
 * [[Turn BlinkStick Off]]
 * [[Blink Color]]
+* [[Morph to Color]]
+* [[Pulse Color]]
 
 ### BlinkStick Pro
 
