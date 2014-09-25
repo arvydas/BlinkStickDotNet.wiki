@@ -1,6 +1,6 @@
 ```csharp
 using System;
-using BlinkStick.Hid;
+using BlinkStickDotNet;
 using System.Collections.Generic;
 
 namespace SetRandomColor
@@ -11,7 +11,7 @@ namespace SetRandomColor
 		{
 			Console.WriteLine ("Set random color.\r\n");
 
-			BlinkstickHid[] devices = BlinkstickHid.AllDevices();
+			BlinkStick[] devices = BlinkStick.AllDevices();
 
 			if (devices.Length == 0) {
 				Console.WriteLine ("Could not find any BlinkStick devices...");
@@ -19,7 +19,7 @@ namespace SetRandomColor
 			}
 
 			//Iterate through all of them
-			foreach (BlinkstickHid device in devices)
+			foreach (BlinkStick device in devices)
 			{
 				//Open the device
 				if (device.OpenDevice ()) 
