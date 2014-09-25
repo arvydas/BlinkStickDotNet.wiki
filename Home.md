@@ -8,6 +8,7 @@ This is officially supported BlinkStick API implementation for Microsoft.NET/Mon
 * [[Find By Serial Number]]
 * [[Set Random Color]]
 * [[Turn BlinkStick Off]]
+* [[Blink Color]]
 
 ### BlinkStick Pro
 
