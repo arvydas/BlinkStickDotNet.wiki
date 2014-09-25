@@ -9,7 +9,7 @@ namespace BlinkTest
 	{
 		public static void Main (string[] args)
 		{
-			BlinkStick device = BlinkStick.FirstDevice ();
+			BlinkStick device = BlinkStick.FindFirst ();
 			if (device != null && device.OpenDevice ()) {
 				foreach (string color in new string[] {"red", "green", "blue"})
 				{
