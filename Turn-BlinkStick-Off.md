@@ -1,6 +1,6 @@
 ```csharp
 using System;
-using BlinkStick.Hid;
+using BlinkStickDotNet;
 
 namespace TurnOff
 {
@@ -10,7 +10,7 @@ namespace TurnOff
 		{
 			Console.WriteLine ("Turn Off.\r\n");
 
-			BlinkstickHid device = BlinkstickHid.FirstDevice ();
+			BlinkStick device = BlinkStick.FirstDevice ();
 
 			if (device != null) {
 				if (device.OpenDevice ()) {
