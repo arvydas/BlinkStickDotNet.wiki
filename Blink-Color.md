@@ -14,7 +14,7 @@ namespace BlinkTest
 				foreach (string color in new string[] {"red", "green", "blue"})
 				{
 					Console.WriteLine (color);
-					device.SetColor(color);
+					device.Blink(color);
 					Thread.Sleep(1000);
 				}
 			}
