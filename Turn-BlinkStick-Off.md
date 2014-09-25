@@ -10,7 +10,7 @@ namespace TurnOff
 		{
 			Console.WriteLine ("Turn Off.\r\n");
 
-			BlinkStick device = BlinkStick.FirstDevice ();
+			BlinkStick device = BlinkStick.FindFirst ();
 
 			if (device != null) {
 				if (device.OpenDevice ()) {
