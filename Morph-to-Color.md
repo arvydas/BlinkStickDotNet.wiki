@@ -8,7 +8,7 @@ namespace MorphTest
 	{
 		public static void Main (string[] args)
 		{
-			BlinkStick device = BlinkStick.FirstDevice ();
+			BlinkStick device = BlinkStick.FindFirst ();
 			if (device != null && device.OpenDevice ()) {
 				device.Morph ("red");
 				device.Morph ("green");
