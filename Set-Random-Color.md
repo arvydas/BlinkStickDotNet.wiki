@@ -11,7 +11,7 @@ namespace SetRandomColor
 		{
 			Console.WriteLine ("Set random color.\r\n");
 
-			BlinkStick[] devices = BlinkStick.AllDevices();
+			BlinkStick[] devices = BlinkStick.FindAll();
 
 			if (devices.Length == 0) {
 				Console.WriteLine ("Could not find any BlinkStick devices...");
