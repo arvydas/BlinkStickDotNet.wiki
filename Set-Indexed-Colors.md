@@ -1,6 +1,6 @@
 ```csharp
 using System;
-using BlinkStick.Hid;
+using BlinkStickDotNet;
 using System.Threading;
 
 namespace IndexedColors
@@ -11,7 +11,7 @@ namespace IndexedColors
 		{
 			Console.WriteLine ("Set indexed color. \r\nThis example requires BlinkStick Pro with 8 smart pixels connected to R channel.\r\n");
 
-			BlinkstickHid device = BlinkstickHid.FindFirst ();
+			BlinkStick device = BlinkStick.FindFirst ();
 
 			//Set mode to WS2812. Read more about modes here:
 			//http://www.blinkstick.com/help/tutorials/blinkstick-pro-modes
