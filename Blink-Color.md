@@ -1,4 +1,4 @@
-```chsarp
+```csharp
 using System;
 using System.Threading;
 using BlinkStickDotNet;
