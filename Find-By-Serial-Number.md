@@ -1,6 +1,6 @@
 ```csharp
 using System;
-using BlinkStick.Hid;
+using BlinkStickDotNet;
 
 namespace FindBySerial
 {
@@ -12,7 +12,7 @@ namespace FindBySerial
 
 			String serial = "BS010000-1.1";
 
-			if (BlinkstickHid.FindBySerial (serial) != null) {
+			if (BlinkStick.FindBySerial (serial) != null) {
 				Console.WriteLine ("BlinkStick found!");
 			} else {
 				Console.WriteLine ("BlinkStick not found");
