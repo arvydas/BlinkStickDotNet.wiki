@@ -11,7 +11,7 @@ namespace GetInfo
 		{
 			Console.WriteLine ("Information about BlinkSticks.\r\n");
 
-			BlinkStick[] devices = BlinkStick.AllDevices();
+			BlinkStick[] devices = BlinkStick.FindAll();
 
 			if (devices.Length == 0) {
 				Console.WriteLine ("Could not find any BlinkStick devices...");
