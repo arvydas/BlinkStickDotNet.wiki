@@ -11,6 +11,7 @@ This is officially supported BlinkStick API implementation for Microsoft.NET/Mon
 * [[Blink Color]]
 * [[Morph to Color]]
 * [[Pulse Color]]
+* [[Monitor when BlinkStick is connected or disconnected]]
 
 ### BlinkStick Pro
 
