@@ -2,6 +2,8 @@ Welcome to the BlinkStickDotNet wiki!
 
 This is officially supported BlinkStick API implementation for Microsoft.NET/Mono frameworks.
 
+There is an examples folder within source repository with all examples ready to compile and run.
+
 ### BlinkStick and BlinkStick Pro
 
 * [[Get Information About BlinkStick]]
