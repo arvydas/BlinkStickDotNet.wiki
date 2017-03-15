@@ -15,13 +15,13 @@ namespace MonitorTest
 			UsbMonitor monitor = new UsbMonitor();
 
 			//Attach to connected event
-			monitor.Connected += (object sender, DeviceModifiedArgs e) => {
-				Console.WriteLine("BlinkStick " + e.Device.SerialNumber + " connected!");
+			monitor.BlinkStickConnected += (object sender, DeviceModifiedArgs e) => {
+				Console.WriteLine("BlinkStick " + e.Device.Serial + " connected!");
 			};
 
 			//Attach to disconnected event
-			monitor.Disconnected += (object sender, DeviceModifiedArgs e) => {
-				Console.WriteLine("BlinkStick " + e.Device.SerialNumber + " disconnected...");
+			monitor.BlinkStickDisconnected += (object sender, DeviceModifiedArgs e) => {
+				Console.WriteLine("BlinkStick " + e.Device.Serial + " disconnected...");
 			};
 
 			List<BlinkStick> devices = new List<BlinkStick> (BlinkStick.FindAll());
